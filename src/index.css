@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ============================================================
+   GLOBAL STYLES — Social Media Post Composer
+   ============================================================ */
+
+/* ── 1. CSS Custom Properties ─────────────────────────────── */
+:root {
+  /* Brand palette */
+  --primary:          #4f46e5;
+  --primary-light:    #818cf8;
+  --primary-dark:     #3730a3;
+  --accent:           #06b6d4;
+  --success:          #10b981;
+  --warning:          #f59e0b;
+  --danger:           #ef4444;
+
+  /* Neutral scale */
+  --bg:               #f0f2f8;
+  --surface:          #ffffff;
+  --surface-2:        #f8fafc;
+  --border:           #e2e8f0;
+  --text:             #1e293b;
+  --text-muted:       #64748b;
+  --text-inverse:     #ffffff;
+
+  /* Shadows */
+  --shadow-sm:        0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md:        0 4px 16px rgba(0, 0, 0, 0.10);
+  --shadow-lg:        0 10px 40px rgba(0, 0, 0, 0.14);
+  --shadow-glow:      0 0 20px rgba(79, 70, 229, 0.25);
+
+  /* Radius */
+  --radius-sm:        8px;
+  --radius-md:        14px;
+  --radius-lg:        20px;
+  --radius-xl:        28px;
+  --radius-full:      9999px;
+
+  /* Transitions */
+  --transition:       all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast:  all 0.15s ease;
+
+  /* Typography */
+  --font:             'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-mono:        'JetBrains Mono', 'Fira Code', monospace;
+}
+
+/* Dark mode overrides */
+[data-theme='dark'] {
+  --bg:               #0f1117;
+  --surface:          #1a1d27;
+  --surface-2:        #21253a;
+  --border:           #2d3248;
+  --text:             #e2e8f0;
+  --text-muted:       #94a3b8;
+  --shadow-sm:        0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md:        0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-lg:        0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* ── 2. Reset & Base ──────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+
+/* ── 3. Scrollbar ─────────────────────────────────────────── */
+::-webkit-scrollbar        { width: 6px; height: 6px; }
+::-webkit-scrollbar-track  { background: var(--surface-2); }
+::-webkit-scrollbar-thumb  { background: var(--border); border-radius: var(--radius-full); }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+/* ── 4. Selection ─────────────────────────────────────────── */
+::selection {
+  background: rgba(79, 70, 229, 0.25);
+  color: var(--text);
+}
+
+/* ── 5. Focus ring ────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}

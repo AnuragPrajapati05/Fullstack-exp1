@@ -1,0 +1,92 @@
+/* ============================================================
+   ValidationMessage.css
+   ============================================================ */
+
+.validation-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ── Status Pill ──────────────────────────────────────────── */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: var(--radius-full);
+  font-size: 0.86rem;
+  font-weight: 600;
+  border: 1.5px solid transparent;
+  animation: pillIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  transition: var(--transition);
+  width: 100%;
+}
+
+@keyframes pillIn {
+  from { transform: scale(0.93); opacity: 0; }
+  to   { transform: scale(1);    opacity: 1; }
+}
+
+.status-pill.success {
+  background: rgba(16, 185, 129, 0.1);
+  border-color: rgba(16, 185, 129, 0.35);
+  color: var(--success);
+}
+
+.status-pill.warning {
+  background: rgba(245, 158, 11, 0.1);
+  border-color: rgba(245, 158, 11, 0.35);
+  color: var(--warning);
+}
+
+.status-pill.danger {
+  background: rgba(239, 68, 68, 0.1);
+  border-color: rgba(239, 68, 68, 0.35);
+  color: var(--danger);
+}
+
+.status-pill.idle {
+  background: var(--surface-2);
+  border-color: var(--border);
+  color: var(--text-muted);
+}
+
+.status-icon { font-size: 1.1rem; }
+.status-text { flex: 1; }
+
+/* ── Validation Messages List ─────────────────────────────── */
+.val-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0;
+  list-style: none;
+}
+
+.val-msg {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  font-size: 0.8rem;
+  padding: 7px 12px;
+  border-radius: var(--radius-sm);
+  animation: msgIn 0.25s ease;
+}
+
+@keyframes msgIn {
+  from { transform: translateX(-8px); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+
+.val-msg.warning {
+  background: rgba(245, 158, 11, 0.08);
+  color: var(--warning);
+}
+
+.val-msg.error {
+  background: rgba(239, 68, 68, 0.08);
+  color: var(--danger);
+}
+
+.val-msg-icon { margin-top: 1px; flex-shrink: 0; }

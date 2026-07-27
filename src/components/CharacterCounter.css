@@ -1,0 +1,115 @@
+/* ============================================================
+   CharacterCounter.css
+   ============================================================ */
+
+.char-counter {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ── Counter Row ──────────────────────────────────────────── */
+.counter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.counter-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.counter-numbers {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.counter-numbers.green  { color: var(--success); }
+.counter-numbers.orange { color: var(--warning); }
+.counter-numbers.red    { color: var(--danger);  }
+
+/* ── Progress Bar ─────────────────────────────────────────── */
+.progress-track {
+  flex: 1;
+  height: 6px;
+  background: var(--border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.3s ease, background-color 0.3s ease;
+  background: var(--success);
+}
+
+.progress-fill.orange { background: var(--warning); }
+.progress-fill.red    { background: var(--danger); }
+
+/* ── Circle Progress ──────────────────────────────────────── */
+.circle-progress-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 4px;
+}
+
+.circle-progress {
+  position: relative;
+  width: 70px;
+  height: 70px;
+}
+
+.circle-progress svg {
+  transform: rotate(-90deg);
+}
+
+.circle-bg {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 5;
+}
+
+.circle-ring {
+  fill: none;
+  stroke-width: 5;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.4s ease, stroke 0.4s ease;
+}
+
+.circle-ring.green  { stroke: var(--success); }
+.circle-ring.orange { stroke: var(--warning); }
+.circle-ring.red    { stroke: var(--danger); }
+
+.circle-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+.circle-pct {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.circle-pct.green  { color: var(--success); }
+.circle-pct.orange { color: var(--warning); }
+.circle-pct.red    { color: var(--danger); }
+
+.circle-sub {
+  font-size: 0.55rem;
+  color: var(--text-muted);
+  text-align: center;
+}

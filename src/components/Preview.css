@@ -1,0 +1,140 @@
+/* ============================================================
+   Preview.css
+   ============================================================ */
+
+/* ── Preview Card ─────────────────────────────────────────── */
+.preview-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+}
+
+.preview-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+/* ── Platform badges ──────────────────────────────────────── */
+.preview-platforms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 16px;
+}
+
+.platform-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border: 1.5px solid;
+}
+
+.platform-badge.twitter  { background: rgba(29, 161, 242, 0.1); border-color: rgba(29, 161, 242, 0.35); color: #1DA1F2; }
+.platform-badge.linkedin { background: rgba(0, 119, 181, 0.1); border-color: rgba(0, 119, 181, 0.35); color: #0077B5; }
+.platform-badge.facebook { background: rgba(24, 119, 242, 0.1); border-color: rgba(24, 119, 242, 0.35); color: #1877F2; }
+.platform-badge.instagram { background: rgba(225, 48, 108, 0.1); border-color: rgba(225, 48, 108, 0.35); color: #E1306C; }
+.platform-badge.threads  { background: rgba(16, 16, 16, 0.08); border-color: rgba(16, 16, 16, 0.2); color: #555; }
+
+[data-theme='dark'] .platform-badge.threads { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.2); color: #ccc; }
+
+/* ── Post text in preview ─────────────────────────────────── */
+.preview-text-box {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  min-height: 80px;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.preview-placeholder {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* ── Preview image ────────────────────────────────────────── */
+.preview-img {
+  width: 100%;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  max-height: 180px;
+  margin-top: 14px;
+  border: 1px solid var(--border);
+}
+
+/* ── Meta row ─────────────────────────────────────────────── */
+.preview-meta {
+  display: flex;
+  gap: 16px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.preview-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.77rem;
+  color: var(--text-muted);
+}
+
+.preview-meta-item strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
+/* ── Stats Card ───────────────────────────────────────────── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+  gap: 12px;
+}
+
+.stat-item {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 12px;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.stat-item:hover {
+  border-color: var(--primary-light);
+  background: var(--surface);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1.1;
+  margin-bottom: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-label {
+  font-size: 0.69rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stat-icon {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
